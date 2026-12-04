@@ -173,6 +173,8 @@ print(message.content)
 ---
 
 ## 5. 界面
+<img width="1915" height="990" alt="image" src="https://github.com/user-attachments/assets/96e14def-ee37-40d7-b36a-9cbffb3b0bdf" />
+<img width="1860" height="910" alt="image" src="https://github.com/user-attachments/assets/533cb9b8-980e-44b3-a8d6-7511f4f2eb1c" />
 
 - **总览**：今日 / 本月消费、受管 Key、拦截次数、消费趋势、上游账户余额、Key 预算进度、最近请求
 - **API 密钥**：新建、编辑、测试上游连通性、启用 / 停用、重置用量、删除、复制本地 Key
