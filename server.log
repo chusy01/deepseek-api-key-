@@ -1,0 +1,15 @@
+2026-12-03 21:28:14,206  INFO   服务启动 http://127.0.0.1:8787
+2026-12-04 16:38:36,261  INFO   服务启动 http://127.0.0.1:8787
+2026-12-04 16:40:49,395  INFO   创建 Key: jam（预算 ¥280.00 / total）
+2026-12-04 16:46:55,320  INFO   创建 Key: test（预算 ¥2.00 / total）
+2026-12-04 16:51:33,733  INFO   创建 Key: test（预算 ¥2.00 / total）
+2026-12-04 17:09:29,166  INFO   服务启动 http://127.0.0.1:8787
+2026-12-04 17:09:41,462  INFO   key=test model=deepseek-flash status=success cost=¥0.06 tokens=32383/2 1012ms
+2026-12-04 17:09:43,640  INFO   key=test model=deepseek-flash status=success cost=¥0.07 tokens=32383/93 1631ms
+2026-12-04 17:39:24,184  INFO   服务启动 http://127.0.0.1:8787
+2026-12-04 17:41:55,135  INFO   创建 Key: test（预算 ¥1.00 / total）
+2026-12-04 17:47:32,447  INFO   key=test model=deepseek-v4-pro status=success cost=¥0.09 tokens=9390/76 2341ms
+2026-12-04 17:48:16,637  INFO   key=test model=deepseek-v4-pro status=success cost=¥0.01 tokens=9476/234 4515ms
+2026-12-04 17:49:37,784  INFO   服务启动 http://127.0.0.1:8787
+2026-12-04 17:50:01,681  INFO   key=test model=deepseek-v4-pro status=blocked_budget cost=¥0 tokens=0/0 10ms
+2026-12-04 18:33:35,033  INFO   服务启动 http://127.0.0.1:8787
